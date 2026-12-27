@@ -1,0 +1,12 @@
+{
+  "name": "agent-run-guard",
+  "version": "0.1.0",
+  "description": "Run an unattended list of steps, verify each one, and stop for a human when unsure.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "example": "node --experimental-strip-types src/cli.ts example/plan.json"
+  }
+}

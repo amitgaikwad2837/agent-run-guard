@@ -1,0 +1,6 @@
+{
+  "steps": [
+    { "id": "write-file", "run": "node -e \"require('fs').writeFileSync('add.mjs', 'export const add = (a, b) => a + b;')\"", "check": "node -e \"import('./add.mjs').then(m => process.exit(m.add(2, 3) === 5 ? 0 : 1))\"" },
+    { "id": "ask-before-deploy", "run": "node -e \"console.log('Deploy target not chosen. Need a decision.'); process.exit(3)\"", "check": "node -e \"process.exit(0)\"" }
+  ]
+}
